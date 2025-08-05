@@ -1,0 +1,27 @@
+<html>
+<head>
+<title>online shopping</title>
+</head>
+<body>
+<h1 style="text-align:center;">ONLINE SHOPPING</h1>
+<center><img src="C:\Users\RUTHURAN\Downloads\shopee.jpg"width="700"height="500"></center>
+<table border="2px" style="width:100%">
+<tr><th><a href="">MENS</a></th><th><a href="">WOMENS</a></th><th><a href="">KIDS</a></th></tr>
+</table>
+<audio controls>
+     <source src="C:\Users\RUTHURAN\Downloads\welcome-to-our-vlog-spoken-204518.mp3">
+    your device does not support this audio
+</audio>
+<h2>Fashion</h2>
+<video controls width="500" height="300">
+<source src="C:\Users\RUTHURAN\OneDrive\Videos\videoplayback - Copy.mp4">
+your device does not support this vedio
+</video>
+<h2>location</h2>
+<p>you are in the <a href="">kamaraj college of engineering and Tecnology,viruthunagar</a></p>
+<footer>Mail:vijay@gmail.com<br>
+Phone:9876543210<br>
+Address:12/floor,ganthi nagar,chennai<br>
+</footer>
+</body>
+</html>
