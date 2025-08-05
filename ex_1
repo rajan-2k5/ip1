@@ -1,0 +1,53 @@
+<html>
+<head>
+<title>
+Train ticket booking
+</title>
+<style>
+table,th,td{border:2px solid black;color:red;border-collapse:collapse}
+
+</style>
+</head>
+<body>
+<h1><center>FAST TRAIN TICKET BOOKING</center></h1>
+<center><img src="C:\Users\RUTHURAN\OneDrive\사진\train.jpg" height="40%",width="50%"></center>	
+<table style="width:100%">
+<tr>
+<th><h2>FROM:</h2></th>
+<th><h2>TO:</h2></th>
+<th><h2>FIND:</h2></th>
+</tr>
+<tr>
+<td>
+<a href=""><center>search</center></a>
+</td>
+<td>
+<a href=""><center>search</center></a>
+</td>
+<td>
+<a href=""><center>search for train</center></a>
+</td>
+</tr>
+</table>
+<p>
+<h3>IRCTC</h3>
+IRCTC stands for Indian Railway Catering and Tourism Corporation. It is a subsidiary of Indian Railways and is responsible for online ticket booking, catering, and tourism services. IRCTC was established in 1999 and is headquartered in New Delhi, India.
+
+IRCTC's online ticketing platform, called the IRCTC Next Generation e-Ticketing System, allows users to book train tickets, check train availability, and track the status of their bookings. The platform has also introduced various features such as e-wallets, cancellation and refund facilities, and the option to book meals and accommodation on trains.
+
+Apart from ticketing services, IRCTC also offers catering services to passengers through its e-catering services. Passengers can pre-book meals and have them delivered to their seats during their train journey. IRCTC also manages a chain of restaurants under the brand name "Food Plaza" and "Jan Aahar" across various railway stations in India.
+
+IRCTC also provides tourism services through its website, offering various tour packages and hotel bookings for destinations across India. The corporation has also introduced various luxury trains, such as the Maharaja Express and the Buddhist Circuit Tourist Train, which offer a unique travel experience to passengers
+
+ConfirmTkt is an authorised partner of IRCTC and IRCTC has its App as IRCTC Rail Connect.
+<h3>IRCTC Booking Types:</h3>
+IRCTC UTS (Unreserved ticketing system)
+IRCTC UTS is a very handy mobile application, through which you can reserve paperless tickets. With the app on your smartphone, you need not visit the ticket booking counter. One can also get a hard copy of the ticket booked through the UTS app through ATVMs (automatic ticket vending machines). The app also runs in an offline mode, through which you can book a ticket, even if you do not have an internet connection. People buying tickets through the app can pay through the R-wallet (Railway wallet).
+</p>
+<footer>Mail:vijay@gmail.com<br>
+Phone:9876543210<br>
+Address:12/floor,ganthi nagar,chennai<br>
+</footer>						
+</body>
+
+</html>
